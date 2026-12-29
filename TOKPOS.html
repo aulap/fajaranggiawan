@@ -4,32 +4,60 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f8fc">
-  <title>TOKPOS – Aplikasi Kasir Offline untuk Toko Kecil &amp; UMKM | Aulap Software</title>
-  <meta name="description" content="TOKPOS, aplikasi kasir offline Windows untuk toko kecil dan UMKM. Kelola penjualan, stok, pembelian, laporan laba, dan kas. Lisensi Rp299.000/tahun.">
+  <title>TOKPOS | Aplikasi Kasir Offline &amp; Stok Barang untuk Windows</title>
+  <meta name="description" content="TOKPOS, aplikasi kasir offline Windows untuk toko retail, grosir, dan UMKM. Kelola stok, cetak barcode, dan pantau laba rugi. Coba gratis hingga 3 transaksi.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://aulap.my.id/TOKPOS.html">
   <meta property="og:type" content="product">
-  <meta property="og:title" content="TOKPOS – Aplikasi Kasir Offline untuk UMKM | Aulap Software">
-  <meta property="og:description" content="Aplikasi kasir offline untuk UMKM dan toko kecil. Kasir cepat, stok, pembelian, laporan laba, dan shift kas di satu PC Windows. Rp299.000/tahun.">
-  <meta property="og:url" content="https://aulap.my.id/TOKPOS.html">
   <meta property="og:site_name" content="Aulap Software">
   <meta property="og:locale" content="id_ID">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:url" content="https://aulap.my.id/TOKPOS.html">
+  <meta property="og:title" content="TOKPOS | Aplikasi Kasir Offline &amp; Stok Barang untuk Windows">
+  <meta property="og:description" content="TOKPOS, aplikasi kasir offline Windows untuk toko retail, grosir, dan UMKM. Kelola stok, cetak barcode, dan pantau laba rugi. Coba gratis hingga 3 transaksi.">
+  <meta property="og:image" content="https://aulap.my.id/assets/tokpos-dashboard.webp">
+  <meta property="og:image:alt" content="Dashboard penjualan dan stok barang TOKPOS">
+  <meta property="product:price:amount" content="299000">
+  <meta property="product:price:currency" content="IDR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TOKPOS | Aplikasi Kasir Offline &amp; Stok Barang untuk Windows">
+  <meta name="twitter:description" content="TOKPOS, aplikasi kasir offline Windows untuk toko retail, grosir, dan UMKM. Kelola stok, cetak barcode, dan pantau laba rugi. Coba gratis hingga 3 transaksi.">
+  <meta name="twitter:image" content="https://aulap.my.id/assets/tokpos-dashboard.webp">
+  <meta name="twitter:image:alt" content="Dashboard TOKPOS untuk toko retail dan grosir">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
   <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"SoftwareApplication",
-    "name":"TOKPOS",
-    "applicationCategory":"BusinessApplication",
-    "operatingSystem":"Windows 10/11 (64-bit)",
-    "description":"Aplikasi kasir desktop offline untuk toko kecil dan UMKM retail: penjualan, persediaan, pembelian, laporan laba, retur, dan shift kas pada satu PC Windows.",
-    "softwareVersion":"1.0.1",
-    "url":"https://aulap.my.id/TOKPOS.html",
-    "author":{"@type":"Organization","name":"Aulap Software","url":"https://aulap.my.id/"},
-    "offers":{"@type":"Offer","price":"299000","priceCurrency":"IDR","description":"Lisensi 12 bulan untuk satu komputer, satu toko"}
-  }
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "TOKPOS",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+  "softwareVersion": "1.0.3",
+  "inLanguage": "id-ID",
+  "url": "https://aulap.my.id/TOKPOS.html",
+  "screenshot": "https://aulap.my.id/assets/tokpos-dashboard.webp",
+  "description": "TOKPOS, aplikasi kasir offline Windows untuk toko retail, grosir, dan UMKM. Kelola stok, cetak barcode, dan pantau laba rugi. Coba gratis hingga 3 transaksi.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aulap Software",
+    "url": "https://aulap.my.id/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "299000",
+    "priceCurrency": "IDR",
+    "url": "https://aulap.my.id/TOKPOS.html#harga",
+    "description": "Lisensi 12 bulan untuk satu komputer Windows di satu toko."
+  },
+  "featureList": [
+    "Penjualan dan pembelian",
+    "Manajemen stok barang",
+    "Cetak barcode dan scan di kasir",
+    "Pencatatan pengeluaran",
+    "Laporan keuangan dan laba rugi",
+    "Tetap berjualan tanpa internet"
+  ]
+}
   </script>
   <style>
     /* Halaman produk: gaya disekop agar tidak mengubah desktop/header global Aulap. */
@@ -247,6 +275,16 @@ body.tokpos-light .tokpos-page .tp-window {
   background: #F2F4F1;
 }
   </style>
+  <style>
+    .tokpos-page #fitur article svg{display:block;color:#175d9c;margin-bottom:15px;width:30px;height:30px}
+    .tokpos-page #fitur article:nth-child(even) svg{color:#096c60}
+    .tokpos-page #pertanyaan details{border-top:1px solid #b3c5cf}
+    .tokpos-page #pertanyaan summary{font-size:1.04rem;cursor:pointer;font-weight:650;padding:16px 0}
+    .tokpos-page #pertanyaan summary::marker{color:#175d9c}
+    .tokpos-page #pertanyaan details p{max-width:80ch;margin:0 0 16px;color:#304c68}
+    .tokpos-page #harga .tp-offer-side h3{font-size:1.45rem;margin:10px 0}
+    .tokpos-page #harga .tp-offer-main h2{font-size:1.5rem;margin-bottom:8px}
+  </style>
   <script src="assets/cyber-history.js" defer></script>
   <script src="assets/includes.js" defer></script>
   <script src="assets/site.js" defer></script>
@@ -262,17 +300,14 @@ body.tokpos-light .tokpos-page .tp-window {
     <div class="tokpos-page">
       <section class="tp-hero" aria-labelledby="tokpos-title">
         <div class="tp-hero-copy">
-          <div class="tp-label">TOKPOS / APLIKASI KASIR TOKO</div>
-          <h1 id="tokpos-title">TOK<span class="tp-mark">POS</span><span class="tp-h1-sub">Aplikasi Kasir Offline untuk Toko Kecil &amp; UMKM</span></h1>
-          <p class="tp-lead">Bantu toko kelontong, sembako, dan UMKM retail bekerja lebih tertib. Catat penjualan, kelola persediaan, pembelian barang, serta lihat hasil usaha dari satu aplikasi desktop.</p>
-          <ul class="tp-traits" aria-label="Informasi platform TOKPOS">
-            <li>Desktop Windows 10/11 64-bit</li><li>Offline &amp; data lokal</li><li>1 PC untuk 1 toko</li>
-          </ul>
+          <div class="tp-label">Windows 10 &amp; 11 · 64-bit</div>
+          <h1 id="tokpos-title">TOK<span class="tp-mark">POS</span><span class="tp-h1-sub">Aplikasi kasir offline untuk toko retail, grosir, dan UMKM</span></h1>
+          <p class="tp-lead">Catat pembelian, cetak label barcode, dan pindai barang di kasir. Stok otomatis diperbarui setiap kali Anda membeli atau menjual barang. Lihat omzet dan laba bersih per periode.</p>
           <div class="tp-buttons">
-            <a id="tp-download-demo" class="tp-btn tp-btn-primary" href="https://drive.google.com/uc?export=download&id=1_tSlm_MqfCXqtQwt2J-fOdX4nM4ZcO7h" download>Download Demo</a>
-            <a class="tp-btn" href="#harga">Lihat Harga Lisensi</a>
+            <a id="tp-download-demo" class="tp-btn tp-btn-primary" href="https://drive.google.com/uc?export=download&amp;id=1_tSlm_MqfCXqtQwt2J-fOdX4nM4ZcO7h" download><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Unduh demo gratis</a>
+            <a class="tp-btn" href="#harga">Lihat harga lisensi</a>
           </div>
-          <p class="tp-demo-note" id="tp-demo-status">Demo bersifat read-only: lihat antarmuka dan informasi, tanpa membuat transaksi atau mengubah data. Aktivasi diperlukan untuk penggunaan penuh.</p>
+          <p class="tp-demo-note" id="tp-demo-status">Coba hingga <strong>3 transaksi penjualan</strong> tanpa lisensi.</p>
         </div>
         <div class="tp-window" aria-label="Area screenshot aplikasi TOKPOS">
           <div class="tp-titlebar"><span>▣ TOKPOS — Dashboard</span><div class="tp-title-controls" aria-hidden="true"><span>—</span><span>□</span><span>×</span></div></div>
@@ -287,14 +322,15 @@ body.tokpos-light .tokpos-page .tp-window {
       </section>
 
       <section class="tp-section" id="fitur" aria-labelledby="tp-feature-title">
-        <div class="tp-heading"><div><span class="tp-overline">Untuk operasional toko sehari-hari</span><h2 id="tp-feature-title">Fitur utama TOKPOS</h2><p>Dari melayani pembeli hingga memantau hasil usaha, semuanya dalam satu aplikasi.</p></div></div>
+        <div id="cocok" class="tp-overline">Fitur utama TOKPOS</div>
+        <h2 id="tp-feature-title">Satu aplikasi untuk operasional toko Anda</h2>
         <div class="tp-feature-grid">
-          <article class="tp-feature"><span class="tp-num">01 / KASIR</span><h3>Kasir Cepat &amp; Penjualan</h3><p>Cari produk lewat nama, SKU, atau barcode. Dukung diskon, harga eceran/grosir, keranjang tertunda, dan cetak ulang struk.</p></article>
-          <article class="tp-feature"><span class="tp-num">02 / STOK</span><h3>Persediaan &amp; Stok Opname</h3><p>Pantau jumlah stok dan barang menipis. Lakukan koreksi tercatat serta cocokkan stok fisik lewat opname sebelum finalisasi.</p></article>
-          <article class="tp-feature"><span class="tp-num">03 / LAPORAN</span><h3>Laporan Penjualan &amp; Laba</h3><p>Lihat omzet, produk terlaris, persediaan, dan transaksi per periode. Laporan laba rugi tersedia untuk Owner.</p></article>
-          <article class="tp-feature"><span class="tp-num">04 / PEMBELIAN</span><h3>Pembelian &amp; Supplier</h3><p>Catat pembelian dari pemasok dan penerimaan barang. Persediaan bertambah dan harga pokok (HPP) tercatat otomatis.</p></article>
-          <article class="tp-feature"><span class="tp-num">05 / OPERASIONAL</span><h3>Shift Kas &amp; Hak Akses</h3><p>Awasi buka-tutup kasir, kas masuk/keluar, dan pembagian wewenang Owner, Admin, serta Kasir.</p></article>
-          <article class="tp-feature"><span class="tp-num">06 / KONTROL</span><h3>Retur, Refund &amp; VOID</h3><p>Kelola pengembalian barang atau pembatalan penjualan dengan catatan transaksi yang dapat ditelusuri.</p></article>
+          <article class="tp-feature"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M2 4h3l3 12h11l3-9H6M10 20a1 1 0 1 0 0 .1M18 20a1 1 0 1 0 0 .1M11 4h6m-3-3v6"/></svg><h3>Penjualan dan pembelian</h3><p>Harga grosir berlaku otomatis sesuai jumlah yang dibeli. Saat barang datang, catat pembelian dari pemasok untuk menambah stok.</p></article>
+          <article class="tp-feature"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M12 2 2 7v10l10 5 10-5V7ZM2 7l10 5 10-5M12 12v10M7 4.5l10 5V14"/></svg><h3>Manajemen stok barang</h3><p>Lihat barang yang hampir habis sebelum memesan lagi. Saat stok opname, cocokkan jumlah di rak dengan catatan toko.</p></article>
+          <article class="tp-feature"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M2 8V4h4m12 0h4v4M2 16v4h4m12 0h4v-4M6 8v8m3-8v8m3-8v8m1-8v8m4-8v8"/></svg><h3>Cetak barcode dan scan di kasir</h3><p>Cetak label per barang atau sekaligus dari nota pembelian. Scanner barcode menambahkan barang ke keranjang hanya jika kodenya cocok persis.</p></article>
+          <article class="tp-feature"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M5 2l3 2 4-2 4 2 3-2v20l-3-2-4 2-4-2-3 2ZM9 8h6m-6 4h6m-6 4h3"/></svg><h3>Pencatatan pengeluaran</h3><p>Catat biaya listrik, sewa, dan ongkos kirim. Biaya operasional ikut diperhitungkan dalam laporan laba rugi.</p></article>
+          <article class="tp-feature"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M3 3v18h18M8 16v-4m5 4V8m5 8V4"/></svg><h3>Laporan keuangan dan laba rugi</h3><p>Pemilik toko bisa melihat omzet, harga pokok penjualan, dan laba bersih per periode, lalu mengekspor laporan ke CSV.</p></article>
+          <article class="tp-feature"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M3 3l18 18M2 9q2-2 5-3m4-1q6-1 11 4M5 13q3-3 6-3m5 1q2 1 3 2M8 17q4-4 8 0M12 20v.1"/></svg><h3>Tetap berjualan tanpa internet</h3><p>Saat koneksi putus, kasir tetap bisa mencatat transaksi dan mencetak struk. Data tersimpan di komputer toko dan bisa dicadangkan secara lokal.</p></article>
         </div>
       </section>
 
@@ -370,39 +406,41 @@ body.tokpos-light .tokpos-page .tp-window {
         </div>
       </section>
 
-      <section class="tp-section" id="cocok" aria-labelledby="tp-scope-title">
-        <div class="tp-heading"><div><span class="tp-overline">Dirancang untuk usaha retail mandiri</span><h2 id="tp-scope-title">Cocok untuk toko kecil dan UMKM Indonesia</h2></div></div>
-        <div class="tp-scope">
-          <div class="tp-panel"><h3>Untuk toko yang ingin lebih tertib</h3><p>Toko kelontong, sembako, aksesori, alat tulis, perlengkapan rumah, dan toko retail skala kecil yang melayani pembeli langsung.</p></div>
-          <div class="tp-panel"><h3>Operasional sederhana, data di komputer sendiri</h3><p>TOKPOS dipasang di satu PC Windows untuk satu toko. Aktivitas kasir berlangsung offline dan data dapat dicadangkan secara lokal.</p></div>
+      <section class="tp-section" id="harga" aria-labelledby="tp-price-title">
+        <div class="tp-offer">
+          <div class="tp-offer-main">
+            <h2 id="tp-price-title">Harga lisensi TOKPOS</h2>
+            <p class="tp-price">Rp299.000 <span>/ tahun</span></p>
+            <p>Untuk satu komputer Windows di satu toko. Lisensi aktif selama 12 bulan tanpa batas jumlah nota penjualan.</p>
+            <div class="tp-buttons">
+              <a class="tp-btn tp-btn-primary" href="contact.html?product=TOKPOS&amp;intent=license">Beli lisensi</a>
+              <a class="tp-btn" href="payment.html">Metode pembayaran</a>
+            </div>
+          </div>
+          <div class="tp-offer-side">
+            <h3>Coba dengan barang di toko Anda</h3>
+            <p>Masukkan produk, cetak label, lalu pindai barcode untuk membuat nota. Demo menyimpan hingga tiga nota penjualan per database. Setelah itu, aktifkan lisensi untuk melanjutkan penjualan.</p>
+            <a class="tp-btn" id="tp-demo-secondary" href="https://drive.google.com/uc?export=download&amp;id=1_tSlm_MqfCXqtQwt2J-fOdX4nM4ZcO7h" download>Unduh demo untuk Windows</a>
+          </div>
         </div>
       </section>
-
-      <section class="tp-section" id="harga" aria-labelledby="tp-price-title">
-        <div class="tp-heading"><div><span class="tp-overline">Harga transparan untuk UMKM</span><h2 id="tp-price-title">Harga Lisensi &amp; Demo Read-Only</h2></div></div>
-        <div class="tp-offer">
-          <article class="tp-offer-main">
-            <span class="tp-overline">Lisensi TOKPOS Desktop • 1 Perangkat</span>
-            <div class="tp-price">Rp299.000 <span>/ tahun</span></div>
-            <p>Lisensi berlaku 12 bulan untuk satu komputer Windows di satu toko, dengan aktivasi offline.</p>
-            <ul><li>Seluruh fitur utama TOKPOS selama lisensi aktif.</li><li>Data usaha disimpan di komputer toko, bukan di cloud.</li><li>Backup database dapat dilakukan secara lokal.</li></ul>
-            <div class="tp-buttons"><a class="tp-btn tp-btn-primary" href="contact.html?product=TOKPOS&amp;intent=license">Beli Lisensi</a><a class="tp-btn" href="payment.html">Metode Pembayaran</a></div>
-            <div class="tp-spec"><span><strong>Versi:</strong> 1.0.1</span><span><strong>OS:</strong> Windows 10/11 64-bit</span><span><strong>Penggunaan:</strong> 1 PC / 1 toko</span></div>
-          </article>
-          <aside class="tp-offer-side" aria-labelledby="tp-evaluate-title">
-            <div><span class="tp-overline">Coba sebelum membeli</span><h3 id="tp-evaluate-title" style="font-size:1.45rem;margin:12px 0 0">Demo TOKPOS (Read-Only)</h3>
-              <p>Kenali tampilan kasir, stok, pembelian, dan laporan sebelum membeli. Mode demo hanya untuk melihat; transaksi dan perubahan data tidak dapat disimpan.</p>
-              <ol class="tp-demo-steps"><li>Download dan instal TOKPOS pada komputer Windows 64-bit.</li><li>Buka aplikasi dalam mode Demo (Read-Only).</li><li>Jelajahi menu dan informasi yang tersedia tanpa melakukan transaksi atau mengubah data.</li></ol>
-            </div>
-            <div><a id="tp-demo-secondary" class="tp-btn" href="https://drive.google.com/uc?export=download&id=1_tSlm_MqfCXqtQwt2J-fOdX4nM4ZcO7h" download>Download Demo</a><p class="tp-muted" style="font-size:.79rem;margin-top:9px">Untuk mencatat transaksi, mengelola stok, dan menyimpan perubahan, gunakan lisensi TOKPOS aktif.</p></div>
-          </aside>
-        </div>
+      <section class="tp-section" id="pertanyaan" aria-labelledby="tp-faq">
+        <h2 id="tp-faq">Pertanyaan sebelum membeli</h2>
+        <details><summary>Apakah TOKPOS bisa memakai harga eceran dan grosir?</summary>
+          <p>Bisa. Misalnya, harga satu buku Rp5.000 dan harga grosir Rp4.500 per buku untuk pembelian minimal 12 buah. Setelah Anda mengatur batas tersebut, TOKPOS memilih harga sesuai jumlah di keranjang.</p>
+        </details>
+        <details><summary>Scanner dan printer apa yang bisa digunakan?</summary>
+          <p>Pilih scanner barcode yang membaca Code 128 dan bekerja seperti keyboard. TOKPOS bisa mencetak label pada rol atau stiker A4, serta struk pada printer thermal 58 mm atau 80 mm. Nota juga bisa dicetak di kertas A4 dan A5.</p>
+        </details>
+        <details><summary>Apakah transaksi tetap bisa dicatat saat internet mati?</summary>
+          <p>Ya. Penjualan, pembelian, stok, dan laporan berjalan di komputer toko. Untuk QRIS atau transfer, periksa penerimaan dana melalui bank atau penyedia pembayaran sebelum menyelesaikan transaksi.</p>
+        </details>
       </section>
       <dialog class="tp-lightbox" id="tp-image-dialog" aria-labelledby="tp-image-dialog-title">
         <div class="tp-lightbox-head"><span id="tp-image-dialog-title">Tampilan TOKPOS</span><button class="tp-lightbox-close" type="button" aria-label="Tutup gambar">✕ Tutup</button></div>
         <img id="tp-image-dialog-img" alt="Screenshot TOKPOS dalam ukuran besar">
       </dialog>
-      <div class="tp-foot"><span>© Aulap Software • TOKPOS untuk toko kecil &amp; UMKM Indonesia</span><span>Butuh penjelasan? <a href="contact.html">Hubungi Aulap Software</a> · <a href="software.html">Software lainnya</a></span></div>
+      <div class="tp-foot"><span>© Aulap Software • TOKPOS v1.0.3</span><span>Butuh penjelasan? <a href="contact.html">Hubungi Aulap Software</a> · <a href="software.html">Software lainnya</a></span></div>
     </div>
   </main>
   <div data-include="includes/footer.html"></div>
